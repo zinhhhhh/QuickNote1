@@ -1,0 +1,68 @@
+[versions]
+agp = "8.13.0"
+androidxAppcompat = "1.7.0"
+appcompatVersion = "1.6.1"
+compiler = "4.16.0"
+constraintlayoutVersion = "2.1.4"
+core = "1.17.0"
+coreVersion = "1.13.1"
+databindingAdapters = "8.13.0"
+desugar_jdk_libs = "2.1.5"
+glide = "5.0.5"
+glideVersion = "4.16.0"
+googleMaterial = "1.12.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+lifecycleLivedata = "2.8.6"
+lifecycleViewmodel = "2.9.4"
+lifecycleViewmodelVersion = "2.8.6"
+material = "1.13.0"
+activity = "1.11.0"
+constraintlayout = "2.2.1"
+materialVersion = "1.11.0"
+recyclerview = "1.4.0"
+recyclerviewVersion = "1.3.2"
+roomCompiler = "2.6.1"
+roomRuntime = "2.8.1"
+baselibrary = "3.2.0-alpha11"
+roomRuntimeVersion = "2.6.1"
+
+[libraries]
+appcompat-v161 = { module = "androidx.appcompat:appcompat", version.ref = "appcompatVersion" }
+appcompat-v170 = { module = "androidx.appcompat:appcompat", version.ref = "androidxAppcompat" }
+compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "glide" }
+compiler-v4160 = { module = "com.github.bumptech.glide:compiler", version.ref = "compiler" }
+constraintlayout-v214 = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayoutVersion" }
+core = { module = "androidx.core:core", version.ref = "core" }
+core-v1131 = { module = "androidx.core:core", version.ref = "coreVersion" }
+databinding-adapters = { module = "androidx.databinding:databinding-adapters", version.ref = "databindingAdapters" }
+databinding-runtime = { module = "androidx.databinding:databinding-runtime", version.ref = "databindingAdapters" }
+desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar_jdk_libs" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+glide-v4160 = { module = "com.github.bumptech.glide:glide", version.ref = "glideVersion" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+lifecycle-livedata = { module = "androidx.lifecycle:lifecycle-livedata", version.ref = "lifecycleViewmodel" }
+lifecycle-livedata-v286 = { module = "androidx.lifecycle:lifecycle-livedata", version.ref = "lifecycleLivedata" }
+lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycleViewmodel" }
+lifecycle-viewmodel-v286 = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycleViewmodelVersion" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+material-v1110 = { module = "com.google.android.material:material", version.ref = "materialVersion" }
+material-v1120 = { module = "com.google.android.material:material", version.ref = "googleMaterial" }
+recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
+recyclerview-v132 = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerviewVersion" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
+room-compiler-v261 = { module = "androidx.room:room-compiler", version.ref = "roomCompiler" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
+baselibrary = { group = "androidx.databinding", name = "baseLibrary", version.ref = "baselibrary" }
+room-runtime-v261 = { module = "androidx.room:room-runtime", version.ref = "roomRuntimeVersion" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+

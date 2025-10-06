@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">QuickNote</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="search_hint">Nhập để tìm…</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="deleted">Đã xóa ghi chú</string>
+    <string name="undo">Hoàn tác</string>
+    <string name="title_new_note">Ghi chú mới</string>
+    <string name="title_edit_note">Sửa ghi chú</string>
+    <string name="hint_title">Tiêu đề</string>
+    <string name="hint_content">Nội dung</string>
+    <string name="hint_image_url">Link ảnh (tùy chọn)</string>
+    <string name="sort">Sắp xếp</string>
+    <string name="sort_newest">Sắp xếp: Mới nhất</string>
+    <string name="sort_oldest">Sắp xếp: Cũ nhất</string>
+    <string name="confirm_delete">Xóa ghi chú này?</string>
+    <string name="add_note">Add note</string>
+    <string name="pick_image">Choose image</string>
+    <string name="clear_image">Clear image</string>
+    <string name="image_preview">Image preview</string>
+</resources>
